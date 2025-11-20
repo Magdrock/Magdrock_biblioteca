@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestión de Salas - Drácula</title>
+    {% load static %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'css/estilos.css' %}" rel="stylesheet">
+</head>
+<body>
+    <style>
+/* FIX INMEDIATO PARA TABLA */
+table tr td {
+    color: #c9aa71 !important;
+}
+table tr th {
+    color: #c9aa71 !important;
+}
+</style>
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="{% url 'pagina_principal' %}">🏰 Inicio</a></li>
+                <li class="breadcrumb-item active">⚰️ Gestión de Salas</li>
+            </ol>
+        </nav>
+
+        <div class="card">
+            <div class="card-header">
+                <h1 class="card-title mb-0 flicker">⚰️ Gestión de Salas Nocturnas</h1>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h5>📋 Lista de Salas</h5>
+                    <a href="{% url 'crear_sala' %}" class="btn btn-success">
+                        ➕ Crear Nueva Sala
+                    </a>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nombre</th>
+                                <th>Capacidad</th>
+                                <th>Estado</th>
+                                <th>Habilitada</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for sala in salas %}
+                            <tr>
+                                <td>{{ sala.id }}</td>
+                                <td>{{ sala.nombre }}</td>
+                                <td>{{ sala.capacidad_maxima }}</td>
+                                <td>
+                                    <span class="badge {% if sala.estado == 'disponible' %}bg-success{% else %}bg-danger{% endif %}">
+                                        {{ sala.estado }}
+                                    </span>
+                                </td>
+                                <td>
+                                    {% if sala.habilitada %}
+                                    <span class="badge bg-success">Sí</span>
+                                    {% else %}
+                                    <span class="badge bg-danger">No</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <div class="btn-group btn-group-sm">
+                                        <a href="{% url 'editar_sala' sala.id %}" class="btn btn-outline-primary">
+                                            ✏️ Editar
+                                        </a>
+                                        <a href="{% url 'eliminar_sala' sala.id %}" class="btn btn-outline-danger">
+                                            🗑️ Eliminar
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr>
+                                <td colspan="6" class="text-center">
+                                    <div class="alert alert-warning">
+                                        🕸️ No hay salas registradas en el sistema...
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="{% url 'pagina_principal' %}" class="btn btn-secondary">← Volver al Castillo</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

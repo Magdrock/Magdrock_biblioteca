@@ -1,0 +1,333 @@
+/* Importar tipografía gótica */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+/* Estilos base con tema Drácula */
+body {
+    background-image: url('data:image/jpeg;base64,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');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: 'MedievalSharp', cursive;
+    color: #f8f8f2;
+}
+
+/* Contenedor principal estilo gótico */
+.container {
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 2px solid #8B0000;
+    border-radius: 0;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 30px rgba(139, 0, 0, 0.5);
+}
+
+/* Tarjetas estilo castillo */
+.card {
+    background-color: rgba(40, 40, 40, 0.95);
+    border: 1px solid #8B0000;
+    border-radius: 0;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+    color: #f8f8f2;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #2c0000, #8B0000);
+    border-bottom: 2px solid #5a0000;
+    color: #f8f8f2;
+    font-family: 'UnifrakturMaguntia', cursive;
+}
+
+/* Efectos de texto gótico */
+.flicker {
+    font-family: 'UnifrakturMaguntia', cursive;
+    animation: flicker 2s infinite alternate;
+    color: #ff4444;
+    text-shadow: 0 0 5px #ff0000;
+}
+
+@keyframes flicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        text-shadow: 0 0 4px #fff, 0 0 11px #fff, 0 0 19px #fff, 
+                     0 0 40px #ff0000, 0 0 80px #ff0000, 
+                     0 0 90px #ff0000, 0 0 100px #ff0000, 
+                     0 0 150px #ff0000;
+    }
+    20%, 24%, 55% {
+        text-shadow: 0 0 2px #fff, 0 0 5px #fff, 0 0 10px #ff0000;
+    }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+    border-color: #ff4444 !important;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 68, 68, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 68, 68, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 68, 68, 0);
+    }
+}
+
+/* Bordes góticos */
+.gothic-border {
+    border: 3px solid #8B4513;
+    padding: 20px;
+    border-radius: 0;
+    background: linear-gradient(135deg, #2c0000, #5a0000);
+    color: #f8f8f2;
+    font-family: 'UnifrakturMaguntia', cursive;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Breadcrumb estilo antiguo */
+.breadcrumb {
+    background-color: rgba(90, 0, 0, 0.8);
+    border-radius: 0;
+    padding: 10px 15px;
+    border: 1px solid #8B4513;
+}
+
+.breadcrumb-item a {
+    color: #ff9999;
+    text-decoration: none;
+}
+
+.breadcrumb-item.active {
+    color: #ff4444;
+}
+
+/* Alertas estilo medieval */
+.alert {
+    background-color: rgba(60, 0, 0, 0.9);
+    border: 1px solid #8B4513;
+    border-radius: 0;
+    color: #f8f8f2;
+}
+
+.alert-info {
+    background-color: rgba(0, 40, 60, 0.9);
+    border-color: #0066cc;
+}
+
+.alert-warning {
+    background-color: rgba(90, 60, 0, 0.9);
+    border-color: #cc9900;
+}
+
+.alert-danger {
+    background-color: rgba(90, 0, 0, 0.9);
+    border-color: #ff4444;
+}
+
+.alert-success {
+    background-color: rgba(0, 60, 0, 0.9);
+    border-color: #00cc66;
+}
+
+/* Botones estilo Drácula */
+.btn {
+    border-radius: 0;
+    border: 1px solid #8B4513;
+    font-family: 'MedievalSharp', cursive;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(139, 0, 0, 0.4);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #8B0000, #5a0000);
+    border-color: #ff4444;
+    color: #f8f8f2;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #333, #555);
+    border-color: #666;
+    color: #f8f8f2;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #006600, #004400);
+    border-color: #00cc66;
+    color: #f8f8f2;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #990000, #660000);
+    border-color: #ff4444;
+    color: #f8f8f2;
+}
+
+.btn-outline-primary {
+    background: transparent;
+    border-color: #ff4444;
+    color: #ff4444;
+}
+
+.btn-outline-primary:hover {
+    background: #ff4444;
+    color: #000;
+}
+
+/* Badges estilo gótico */
+.badge {
+    border-radius: 0;
+    font-family: 'MedievalSharp', cursive;
+}
+
+.bg-success {
+    background-color: #006600 !important;
+}
+
+.bg-danger {
+    background-color: #990000 !important;
+}
+
+.bg-warning {
+    background-color: #cc9900 !important;
+}
+
+/* Formularios estilo antiguo */
+.form-control {
+    background-color: rgba(30, 30, 30, 0.9);
+    border: 1px solid #8B4513;
+    border-radius: 0;
+    color: #f8f8f2;
+    font-family: 'MedievalSharp', cursive;
+}
+
+.form-control:focus {
+    background-color: rgba(40, 40, 40, 0.9);
+    border-color: #ff4444;
+    box-shadow: 0 0 0 0.2rem rgba(255, 68, 68, 0.25);
+    color: #f8f8f2;
+}
+
+.form-text {
+    color: #cc9999;
+}
+
+.form-label {
+    color: #ff9999;
+    font-weight: bold;
+}
+
+.form-check-input:checked {
+    background-color: #ff4444;
+    border-color: #ff4444;
+}
+
+/* Tablas estilo medieval */
+.table {
+    background-color: rgba(40, 40, 40, 0.9);
+    border-radius: 0;
+    overflow: hidden;
+    color: #f8f8f2;
+}
+
+.table th {
+    background: linear-gradient(135deg, #5a0000, #8B0000);
+    border-color: #8B4513;
+    color: #f8f8f2;
+    font-family: 'UnifrakturMaguntia', cursive;
+}
+
+.table td {
+    border-color: #5a0000;
+    background-color: rgba(30, 30, 30, 0.8);
+}
+
+/* Footer estilo antiguo */
+footer {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    border-radius: 0;
+    margin-top: 20px;
+    border-top: 2px solid #8B0000;
+    color: #cc9999;
+}
+
+/* Navbar estilo gótico */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.95) !important;
+    border-bottom: 2px solid #8B0000;
+}
+
+/* Selectores estilo antiguo */
+select.form-control {
+    background-color: rgba(30, 30, 30, 0.9);
+    color: #f8f8f2;
+    border: 1px solid #8B4513;
+}
+
+/* Textos mejorados */
+.text-muted {
+    color: #cc9999 !important;
+}
+
+code {
+    color: #ff9999;
+    background-color: rgba(90, 0, 0, 0.5);
+    padding: 2px 4px;
+}
+
+/* Mejoras de contraste */
+.card-title {
+    color: #ff9999;
+}
+
+.card-text {
+    color: #f8f8f2;
+}
+
+/* Efectos hover para tarjetas */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 68, 68, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* Estilos para la sección de reserva programada */
+#seccion_programada {
+    background: rgba(60, 0, 0, 0.8) !important;
+    border: 1px solid #8B4513 !important;
+}
+/* CORRECCIÓN PARA TEXTOS DE TABLA - TODOS LOS TEXTOS VISIBLES */
+.table td,
+.table th {
+    color: #c9aa71 !important;
+}
+
+/* Específico para nombres de sala y todos los textos de tabla */
+.table tbody tr td,
+.table tbody tr th {
+    color: #c9aa71 !important;
+}
+
+/* Asegurar que botones en tabla también sean visibles */
+.table .btn {
+    color: #c9aa71 !important;
+}
+
+/* Contenido de celdas específicamente */
+.table td:first-child,
+.table td:nth-child(2),
+.table td:nth-child(3),
+.table td:nth-child(4),
+.table td:nth-child(5),
+.table td:nth-child(6) {
+    color: #c9aa71 !important;
+}
